@@ -1,8 +1,8 @@
 # Remote desktop access to the VM
 
-The virtual machine is running a [Remote Desktop Protocol](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol) (RDP) server of TCP port `3389`. To access the desktop:
+The virtual machine is running a [Remote Desktop Protocol](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol) (RDP) server on TCP port `3389`. To access the desktop:
 
-1. Start an RDP client on your local machine.
+1. Start a RDP client on your local machine.
 2. Use the IP address or host name of the VM as the `PC name`. 
 3. Connect. 
 4. You will then be presented with the `xrdp` login screen:
